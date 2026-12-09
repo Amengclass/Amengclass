@@ -2,16 +2,26 @@
 
 ## 🚀 我正在做的
 
-### ⚡ cc-switch 增强版 —— AI 编程助手统一控制面
+### ⚡ CC Switch Magic —— AI 编程助手统一控制面
 
-基于 [farion1231/cc-switch](https://github.com/farion1231/cc-switch)（12.6w+ ⭐）深度魔改的 fork，一个桌面端搞定 **Claude Code / Codex / OpenCode / OpenClaw / Grok Build / Hermes Agent** 的配置管理：
+基于 [farion1231/cc-switch](https://github.com/farion1231/cc-switch)（12.6w+ ⭐）的「**官方源码 + 补丁层**」增强版：一个桌面端搞定 **Claude Code / Codex / OpenCode / OpenClaw / Grok Build / Hermes Agent** 的配置管理，并叠加 SSH 远程控制面、Docker 目标与桌面悬浮球。
+
+**项目仓库** · [Amengclass/cc-switch-patches](https://github.com/Amengclass/cc-switch-patches)　　**下载安装** · [最新 Release](https://github.com/Amengclass/cc-switch-patches/releases/latest)
+
+<p align="center">
+  <a href="https://github.com/Amengclass/cc-switch-patches/releases/latest"><img src="https://img.shields.io/github/v/release/Amengclass/cc-switch-patches?label=Release&color=blue" alt="Latest Release"></a>
+  <a href="https://github.com/Amengclass/cc-switch-patches/releases"><img src="https://img.shields.io/github/downloads/Amengclass/cc-switch-patches/total?label=Downloads&color=green" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="Platform">
+</p>
 
 | 能力 | 说明 |
 |---|---|
-| 🖥️ SSH 远程控制面 | 远端 settings.json 读写、MCP / Prompts / Skills / Sessions 远端管理 |
+| 🖥️ SSH 远程控制面 | 远端 settings.json 读写，MCP / Prompts / Skills / Sessions 远端管理 |
 | 🐳 Docker 目标 | 直接管理容器内的 Agent 环境 |
 | 🎯 桌面悬浮球 | 全局快速切换，不打断工作流 |
-| ✅ 上游功能零丢失 | 本机原生功能完整保留，魔改只是叠加层 |
+| 🔀 直连 / 路由 / 聚合 | 三种连接模式；全局代理支持跟随系统 / 直连 / 自定义 |
+| ✅ 上游功能零丢失 | 官方源码 + 补丁层组装，55 项功能断言 + 官方更新零丢失门禁 |
+| 🚀 持续跟版 | 当前基线官方 **v4.0.50**，官方发版后快速跟进 |
 
 > 技术栈：Rust · TypeScript · Tauri 2 · React
 
@@ -39,5 +49,5 @@
 
 <p align="center">
   <a href="https://github.com/Amengclass"><img src="https://img.shields.io/badge/GitHub-Amengclass-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+  <a href="https://github.com/Amengclass/cc-switch-patches/releases/latest"><img src="https://img.shields.io/badge/Download-CC%20Switch%20Magic-2ea44f?style=for-the-badge&logo=github" alt="Download"></a>
 </p>
----
